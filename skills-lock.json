@@ -48,6 +48,13 @@
       "sourceType": "github",
       "skillPath": "legal/skills/review-contract/SKILL.md",
       "computedHash": "af4605b5ed7607547961c6965a8d6b0d23759d33e253dee5ceabb11a1b559080"
+    },
+    "strategic-planning": {
+      "source": "ognjengt/founder-skills",
+      "commit": "a45931cad934dc6243a68f905485467935a4ad9a",
+      "sourceType": "github",
+      "skillPath": "skills/strategic-planning/SKILL.md",
+      "computedHash": "5541e3f4603932da22d2303d8e240df62269948da80ee3daff6c5e9aa363a0a4"
     }
   }
 }
